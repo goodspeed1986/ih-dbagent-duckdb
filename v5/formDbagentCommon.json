@@ -12,7 +12,8 @@
   
     { "prop": "description", "title": "", "type": "text" },
     { "prop": "version", "title": "$Version", "type": "text" },
-
+    { "prop": "quackUri", "title": "Quack url", "type": "input", "default": "quack:localhost:9495"},
+    { "prop": "quackToken", "title": "Quack token", "type": "password", "default": "Intra_secret"},
     {
       "prop": "activateButton",
       "title": "Активировать эту БД для проекта",
